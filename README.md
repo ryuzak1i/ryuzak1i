@@ -16,7 +16,7 @@
 ## ⋆｡°✩ about.me 
 
 <div align="center">
-<i>(꒪▿꒪)</i>
+<i> currently working on: Forma Yoga ! (꒪▿꒪)</i>
 </div>
 
 <br/>
