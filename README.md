@@ -16,7 +16,7 @@
 ## ⋆｡°✩ about.me 
 
 <div align="center">
-<i> currently working on: Forma Yoga ! (꒪▿꒪)</i>
+<i> currently working on: clippd ! (꒪▿꒪)</i>
 </div>
 
 <br/>
